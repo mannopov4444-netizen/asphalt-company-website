@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Закрываем служебные директории и технические параметры (если появятся)
+Disallow: /cgi-bin/
+Disallow: /*?*utm_
+Disallow: /*?*yclid=
+Disallow: /*?*gclid=
+
+# Явно разрешаем основные языковые разделы и статику
+Allow: /uz/
+Allow: /en/
+Allow: /img/
+
+Host: www.abdulazizpartnerbuild.uz
+Sitemap: https://www.abdulazizpartnerbuild.uz/sitemap.xml

@@ -9,6 +9,7 @@ Disallow: /*?*gclid=
 
 # Явно разрешаем основные языковые разделы и статику
 Allow: /uz/
+Allow: /uz-kr/
 Allow: /en/
 Allow: /img/
 

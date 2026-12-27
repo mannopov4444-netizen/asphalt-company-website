@@ -718,6 +718,11 @@
   </url>
   <url>
     <loc>https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/pothole-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1379,6 +1384,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/curbs-drainage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/bordyury-i-vodootvod/"/>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz/chuqur-tamirlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/pothole-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2093,6 +2109,17 @@
     <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/bordyur-drenaj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/curbs-drainage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/bordyury-i-vodootvod/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz-kr/chuqur-tamirlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/pothole-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2819,6 +2846,17 @@
     <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/avtoturargoh-asfaltlash/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/parking-lot-paving/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/en/pothole-repair/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/chuqur-tamirlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/pothole-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/yamochnyj-remont/"/>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

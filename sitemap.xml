@@ -13,6 +13,17 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/equipment-rental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.abdulazizpartnerbuild.uz/asfaltirovanie-almalyk/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-almalyk/"/>
     <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/asfaltirovanie-almalyk/"/>
@@ -135,6 +146,11 @@
   </url>
   <url>
     <loc>https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/yard-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -328,6 +344,11 @@
   </url>
   <url>
     <loc>https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/parking-lot-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1208,6 +1229,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz/avtoturargoh-asfaltlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/parking-lot-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.abdulazizpartnerbuild.uz/uz/blog/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/blog/"/>
     <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/blog/"/>
@@ -1351,6 +1383,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz/hovli-asfaltlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/yard-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.abdulazizpartnerbuild.uz/uz/ishlar/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/raboty/"/>
     <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/ishlar/"/>
@@ -1371,6 +1414,17 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz/texnika-ijarasi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/equipment-rental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.abdulazizpartnerbuild.uz/uz/yol-belgilari/</loc>
@@ -1890,6 +1944,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz-kr/avtoturargoh-asfaltlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/parking-lot-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.abdulazizpartnerbuild.uz/uz-kr/blog/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/blog/"/>
     <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/blog/"/>
@@ -2033,6 +2098,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz-kr/hovli-asfaltlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/yard-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.abdulazizpartnerbuild.uz/uz-kr/ishlar/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/raboty/"/>
     <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/ishlar/"/>
@@ -2050,6 +2126,17 @@
     <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/narxlar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/prices/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/ceny/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/uz-kr/texnika-ijarasi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/equipment-rental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2715,6 +2802,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/en/equipment-rental/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/texnika-ijarasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/equipment-rental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/arenda-spetstehniki/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/en/parking-lot-paving/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/avtoturargoh-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/parking-lot-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-parkovok/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.abdulazizpartnerbuild.uz/en/prices/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/ceny/"/>
     <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/narxlar/"/>
@@ -2744,6 +2853,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/raboty/"/>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.abdulazizpartnerbuild.uz/en/yard-paving/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://www.abdulazizpartnerbuild.uz/uz/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://www.abdulazizpartnerbuild.uz/uz-kr/hovli-asfaltlash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.abdulazizpartnerbuild.uz/en/yard-paving/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.abdulazizpartnerbuild.uz/asfaltirovanie-dvorov/"/>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
